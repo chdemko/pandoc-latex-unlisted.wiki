@@ -1,0 +1,20 @@
+---
+toc: True
+pandoc-latex-unlisted: [unlisted, [class1, class2]]
+---
+
+Header A {.unlisted}
+========
+
+Header B {.class1 .class2}
+========
+
+Header C {.unnumbered .unlisted}
+========
+
+Header D {.unnumbered}
+========
+
+Header E
+========
+
