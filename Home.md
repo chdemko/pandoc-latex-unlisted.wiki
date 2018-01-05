@@ -13,7 +13,7 @@ The metadata block above is used to not list the headers with the class `class1`
 Example
 -------
 
-Demonstration: Using [pandoc-latex-unlisted-sample.txt] as input gives output file in [pdf].
+Demonstration: Using [pandoc-latex-unlisted-sample.txt] as input (with `-N` option) gives output file in [pdf].
 
 [pandoc-latex-unlisted-sample.txt]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-latex-unlisted/images/pandoc-latex-unlisted-sample.txt
 [pdf]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-latex-unlisted/images/pandoc-latex-unlisted-sample.pdf
